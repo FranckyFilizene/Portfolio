@@ -1,0 +1,65 @@
+#tout_about {
+    padding: 6rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: white;
+    height: 100vh;
+    gap: 2rem;
+}
+
+#noscontact {
+    border: 1px solid gray;
+    border-radius: 1rem;
+    height: 100%;
+    box-shadow: inset 1px 1px 8px 1px rgba(220, 220, 220, 0.253);
+}
+
+#nosmess {
+    border: 1px solid gray;
+    background-color: rgba(0, 0, 0, 0.071);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+form {
+    width: 23rem;
+
+    input {
+        color: white;
+        font-weight: bold;
+        background-color: rgba(35, 35, 35, 0.159);
+        border: none;
+        border-radius: 10px;
+        height: 40px;
+    }
+
+    textarea{
+        color: white;
+        font-weight: bold;
+        background-color: rgba(35, 35, 35, 0.159);
+        border: none;
+        border-radius: 10px;
+    }
+}
+
+#btn button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 7rem;
+    height: 2rem;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(0, 255, 132);
+    transition-property: background-color;
+      transition-timing-function: ease;
+    transition-duration: 5s;
+    transition-delay: 0;
+
+    &:hover{
+        background-color: rgb(0, 38, 255);
+    }
+}
